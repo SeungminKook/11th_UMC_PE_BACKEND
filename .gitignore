@@ -15,8 +15,11 @@ target/
 .env
 .env.*
 !.env.example
+!.env.production.example
+*.pem
 **/application-local.yml
 **/application-local.yaml
+!movie/src/main/resources/application-local.yaml
 **/application-secret.yml
 **/application-secret.yaml
 
